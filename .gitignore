@@ -104,6 +104,7 @@ out/
 
 package-lock.json
 *.lock
+!/bun.lock
 !pnpm-lock.yaml
 
 # PeteZah Specific Secrets 
